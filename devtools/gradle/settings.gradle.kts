@@ -30,6 +30,11 @@ include("gradle-application-plugin", "gradle-extension-plugin", "gradle-init-plu
 dependencyResolutionManagement {
     repositories {
         mavenLocal()
+        // Prefer the same Maven Central mirror used by Quarkus CI to avoid Central rate limits.
+        maven {
+            name = "googleMavenCentral"
+            url = uri("https://maven-central.storage-download.googleapis.com/maven2/")
+        }
         mavenCentral()
     }
 }
