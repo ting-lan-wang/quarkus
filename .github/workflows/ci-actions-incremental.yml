@@ -1977,7 +1977,8 @@ jobs:
 
   oracle-test-pilot-native-tests:
     name: "Oracle Test Pilot ${{matrix.category}} - Native"
-    runs-on: [ self-hosted, Linux, X64, OracleTestPilot ]
+    #runs-on: [ self-hosted, Linux, X64, OracleTestPilot ]
+    runs-on: ubuntu-slim
     # Shared environment: make extra sure not to leak a GitHub token with any permission.
     permissions:
       contents: read
