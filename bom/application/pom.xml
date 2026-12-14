@@ -141,7 +141,7 @@
         <reactive-streams.version>1.0.4</reactive-streams.version>
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
         <mutiny.version>3.3.2</mutiny.version>
-        <jctools-core.version>4.0.5</jctools-core.version>
+        <jctools-core.version>4.0.7</jctools-core.version>
         <lz4.version>1.11.4</lz4.version> <!-- dependency of the kafka-clients that could be overridden by other imported BOMs in the platform -->
         <snappy.version>1.1.10.11</snappy.version>
         <strimzi-test-container.version>0.117.0</strimzi-test-container.version>
@@ -189,7 +189,7 @@
         <error-prone-annotations.version>2.53.0</error-prone-annotations.version>
         <jib-core.version>0.28.2</jib-core.version>
         <google-http-client.version>2.2.0</google-http-client.version>
-        <scram-client.version>3.3</scram-client.version>
+        <scram-client.version>3.4</scram-client.version>
         <picocli.version>4.7.7</picocli.version>
         <google-cloud-functions.version>2.0.2</google-cloud-functions.version>
         <commons-compress.version>1.28.0</commons-compress.version> <!-- Please check with Java Operator SDK / Fabric8 team before updating -->
