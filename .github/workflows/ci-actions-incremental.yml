@@ -1982,7 +1982,14 @@ jobs:
     permissions:
       contents: read
     needs: [configure, initial-build, calculate-test-jobs, early-tests-gate]
-    if: (github.repository == 'quarkusio/quarkus' || github.repository == 'ting-lan-wang/quarkus') && needs.calculate-test-jobs.outputs.otp_native_matrix != '{}'
+    if: >-
+      ${{ !cancelled() &&
+          needs.configure.result == 'success' &&
+          needs.initial-build.result == 'success' &&
+          needs.calculate-test-jobs.result == 'success' &&
+          needs.early-tests-gate.result == 'success' &&
+          (github.repository == 'quarkusio/quarkus' || github.repository == 'ting-lan-wang/quarkus') &&
+          needs.calculate-test-jobs.outputs.otp_native_matrix != '{}' }}
     env:
       COMMON_MAVEN_ARGS: ${{ needs.configure.outputs.common-maven-args }}
     timeout-minutes: ${{matrix.timeout}}
